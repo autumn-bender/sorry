@@ -1,0 +1,52 @@
+:root {
+  --biru: #7B9BAF;
+  --pink: #D4879C;
+  --kuning: #F0E2CE;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: var(--kuning); /* Menggunakan warna kuning sebagai background web */
+    font-family: Arial, sans-serif;
+}
+
+.entry {
+    border: 2px solid #333; /* Border dibuat lebih tipis dan lembut */
+    border-radius: 15px; 
+    padding: 30px;
+    background-color: var(--biru);
+    text-align: center; /* Membuat teks, input, dan tombol otomatis rata tengah */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); /* Tambahan bayangan agar estetis */
+}
+
+/* Gaya untuk input password */
+input[type="password"] {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+    width: 80%;
+}
+
+/* Gaya untuk tombol masuk */
+button {
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    background-color: var(--pink); /* Menggunakan warna pink untuk tombol */
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Teks peringatan dipindah ke file CSS */
+.error-text {
+    color: #3f3f3f;
+    font-weight: bold;
+    margin-top: 15px;
+    font-size: 14px;
+}

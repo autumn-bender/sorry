@@ -1,0 +1,17 @@
+:root {
+  --biru: #7B9BAF;
+  --pink: #D4879C;
+  --kuning: #F0E2CE;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: var(--kuning);
+    font-family: Arial, sans-serif;
+    margin-left: 10px;
+    margin-right: 5px;
+}
